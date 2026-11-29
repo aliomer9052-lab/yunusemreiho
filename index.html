@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yunus Emre İmam Hatip Ortaokulu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7fafc; --grid:#d3e0ef; --ink:#14213d; --muted:#4a5a78;
+  --margin:#e4572e; --mark:#ffc93c; --veil:rgba(247,250,252,.82); --card:#ffffff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#10192c;--grid:#1d2b45;--ink:#eef3fb;--muted:#a7b5cf;--card:#18233b;--mark:#ffc93c;--veil:rgba(16,25,44,.86)}
+}
+:root[data-theme="dark"]{--paper:#10192c;--grid:#1d2b45;--ink:#eef3fb;--muted:#a7b5cf;--card:#18233b;--veil:rgba(16,25,44,.86)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{
+  margin:0;background-color:var(--paper);color:var(--ink);
+  font:400 1.0625rem/1.6 "Public Sans",system-ui,sans-serif;
+}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(var(--veil),var(--veil)),url(images/bina.jpg) center/cover}
+.page{max-width:46rem;margin:0 auto;padding:0 1.25rem 4rem 3.25rem;position:relative;min-height:100vh}
+.page::before{content:"";position:absolute;left:1.6rem;top:0;bottom:0;width:2px;background:var(--margin);opacity:.7}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+.hero{padding:4.5rem 0 3rem}
+h1{font-weight:800;font-size:clamp(2.6rem,11vw,4.6rem);letter-spacing:-.02em}
+h1 mark{background:linear-gradient(transparent 58%,var(--mark) 58% 92%,transparent 92%);color:inherit;padding:0 .1em}
+.lead{font-size:1.2rem;color:var(--muted);max-width:34rem;margin:1.25rem 0 0}
+section{padding:2.25rem 0}
+h2{font-weight:600;font-size:1.75rem;margin-bottom:.9rem}
+p{margin:0 0 1rem;max-width:38rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:.4rem;padding:1rem 1.1rem;box-shadow:4px 4px 0 var(--ink)}
+.card h3{font-size:1.15rem;margin-bottom:.35rem;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.day{list-style:none;margin:0;padding:0;max-width:32rem;background:var(--card);border:2px solid var(--ink);border-radius:.4rem}
+.day li{display:flex;gap:1rem;padding:.7rem 1rem;border-top:1px solid var(--grid)}
+.day li:first-child{border-top:0}
+.day time{font-weight:600;min-width:3.6rem;font-variant-numeric:tabular-nums}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--margin)}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.note{font-size:.9rem;color:var(--muted)}
+.staff{font-family:"Caveat","Bradley Hand","Segoe Script",cursive;font-size:1.6rem;line-height:1.35;font-weight:600}
+.staff strong{font-weight:600;color:var(--muted)}
+footer{padding-top:2rem;border-top:2px solid var(--ink);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.photos{display:grid;gap:1.25rem;grid-template-columns:1fr 1fr}
+.photos figure{margin:0}
+.photos .wide{grid-column:1/-1}
+.photos img{display:block;width:100%;height:auto;border:2px solid var(--ink);border-radius:.4rem;box-shadow:4px 4px 0 var(--ink);background:var(--card)}
+.photos figcaption{font-size:.92rem;color:var(--muted);margin-top:.55rem}
+@media (max-width:30rem){.photos{grid-template-columns:1fr}}
+.photos img{cursor:zoom-in}
+.photos img:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+#lb{border:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:env(safe-area-inset-top,0px) 1rem env(safe-area-inset-bottom,0px);background:transparent;color:#fff}
+#lb[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.75rem}
+#lb::backdrop{background:rgba(8,12,22,.9)}
+#lb img{max-width:min(100%,56rem);max-height:78vh;width:auto;height:auto;border:2px solid #fff;border-radius:.4rem;background:#000;cursor:zoom-out}
+#lb p{margin:0;max-width:none;text-align:center;font-size:.95rem}
+#lbx{position:absolute;top:calc(env(safe-area-inset-top,0px) + .5rem);right:.75rem;font:600 2rem/1 sans-serif;color:#fff;background:transparent;border:0;padding:.25rem .6rem;cursor:pointer}
+#lbx:focus-visible{outline:3px solid var(--mark)}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <h1>Yunus Emre <mark>İmam Hatip</mark> Ortaokulu</h1>
+    <p class="lead">Merak etmeyi, birlikte çalışmayı ve her gün bir şey daha öğrenmeyi önemseyen bir okul.</p>
+  </header>
+
+  <section id="fotograflar">
+    <h2>Okulumuzdan kareler</h2>
+    <div class="photos">
+      <figure class="wide"><img src="images/bina.jpg" alt="Okulun yeşil ve beyaz renkli dört katlı binası" width="471" height="353"><figcaption>Okul binamız</figcaption></figure>
+      <figure class="wide"><img src="images/bahce.jpg" alt="Okul bahçesinde Türk bayraklarıyla toplanmış öğrenciler" width="513" height="265"><figcaption>Okul bahçesinde bayraklarla toplanma</figcaption></figure>
+      <figure><img src="images/sinif.jpg" alt="Öğrencilerin sıralarında ders dinlediği bir sınıf" width="507" height="375" loading="lazy"><figcaption>Sınıfta bir ders</figcaption></figure>
+      <figure><img src="images/deniz.jpg" alt="Deniz kıyısında bisikletlerin yanında toplanmış öğrenciler" width="508" height="388" loading="lazy"><figcaption>Deniz kıyısında gezi</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="hakkimizda">
+    <h2>Hakkımızda</h2>
+    <p>Yunus Emre İmam Hatip Ortaokulu, öğrencilerine güvenli, destekleyici ve hareketli bir öğrenme ortamı sunar. Burada akademik derslerin yanında dini ilimler ve değerler eğitimi de verilir; notlar kadar merak, emek ve arkadaşlık da önemlidir.</p>
+  </section>
+
+  <section id="neler-var">
+    <h2>Okulda neler var?</h2>
+    <div class="grid">
+      <div class="card"><h3>Dersler</h3><p>Genel müfredatın yanında Arapça, Kur’an-ı Kerim ve Peygamberimizin Hayatı dersleri.</p></div>
+      <div class="card"><h3>Kütüphane</h3><p>Sessiz çalışma köşeleri ve her yaşa uygun kitaplar.</p></div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <p>Adres: [Okulun adresi]<br>Telefon: [Telefon numarası]<br>E-posta: <a href="mailto:ornek@okul.edu.tr">ornek@okul.edu.tr</a></p>
+  </section>
+
+  <footer>
+    <p class="staff"><strong>Müdür:</strong> Avni Çakır<br><strong>Müdür yardımcısı:</strong> Erkan Çağman</p>
+    <p class="note">© Yunus Emre İmam Hatip Ortaokulu. Tüm hakları saklıdır.</p>
+  </footer>
+</div>
+<dialog id="lb" aria-label="Büyütülmüş fotoğraf"><button type="button" id="lbx" aria-label="Kapat">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+<script>
+(function(){
+  var d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');
+  document.querySelectorAll('.photos img').forEach(function(im){
+    im.tabIndex=0;im.setAttribute('role','button');
+    function open(){i.src=im.src;i.alt=im.alt;var f=im.parentNode.querySelector('figcaption');c.textContent=f?f.textContent:'';d.showModal();}
+    im.addEventListener('click',open);
+    im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  });
+  d.addEventListener('click',function(){d.close();});
+})();
+</script>
+</body>
+</html>
